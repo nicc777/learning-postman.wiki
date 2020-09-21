@@ -61,4 +61,30 @@ Clicking on the `Define` TAB should now show your imported YAML file
 
 # Creating a Collection
 
-todo
+To create a new collection from the API is as easy as clicking the `Generate Collection` button
+
+<center>
+    <p>click on the map for a image version</p>
+    <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_06.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_06.png" alt="Trail Map" width="400" height="153"></a>
+</center>
+
+Complete the following details:
+
+| Field             | Value                         |
+|-------------------|-------------------------------|
+| Name              | Lab Test                      |
+| Test the API      | Selected                      |
+
+None of the other options need to be selected for the purposes of this lab.
+
+<center>
+    <p>click on the map for a image version</p>
+    <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_07.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_07.png" alt="Trail Map" width="400" height="258"></a>
+</center>
+
+Click `Generate Collection` and the various operations will automatically be created in the new collection, which can be seen once the `Collections` TAB is selected:
+
+<center>
+    <p>click on the map for a image version</p>
+    <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_08.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_08.png" alt="Trail Map" width="329" height="480"></a>
+</center>
