@@ -65,7 +65,7 @@ pm.test("Test return timestamp", function () {
 });
 ```
 
-The first two tests aboveis as is from the example snippets (4). The third was was also from the snippets, but slightly modified (compere to the snippet titled `Response body JSON value check`).
+The first two tests above is as is from the example snippets (4). The third was was also from the snippets, but slightly modified (compere to the snippet titled `Response body JSON value check`).
 
 # Request: Get the user profile
 
