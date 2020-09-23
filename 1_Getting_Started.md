@@ -102,6 +102,7 @@ $ pip3 install dist/test_service-1.0.0.tar.gz
 Now the service can be started:
 
 ```bash
+$ export SWAGGER_UI=1
 $ test-service
  * Serving Flask app "test_service.demo_service" (lazy loading)
  * Environment: production
@@ -110,6 +111,8 @@ $ test-service
  * Debug mode: off
  * Running on http://0.0.0.0:5000/ (Press CTRL+C to quit)
 ```
+
+**_Note_**: the export of the `SWAGGER_UI` variable is to enable the UI which will be at http://localhost:5000/ui 
 
 A quick test can be performed by running the following command in a separate terminal:
 
