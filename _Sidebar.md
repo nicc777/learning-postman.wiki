@@ -13,3 +13,5 @@
 [Postman Environment Setup](5_Postman_Environment_Setup)
 
 [Postman Request Fine Tuning](6_Postman_Request_Fine_Tuning)
+
+[Postman Collection Run (and Testing)](7_Postman_Collection_Run)
