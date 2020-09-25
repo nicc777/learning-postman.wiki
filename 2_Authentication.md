@@ -79,6 +79,6 @@ $ curl --request POST \
 
 **_Note_**: Some sensitive information above have been redacted using `x` characters. 
 
-**_Important_**: Take not of the `--data` parameter as this content will later be used in Postman.
+**_Important_**: Take note of the `--data` parameter as this content will later be used in Postman.
 
 A successful response will include an `access_token`.
