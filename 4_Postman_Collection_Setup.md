@@ -3,7 +3,7 @@
 First, open the Collections editor by clicking on the three dots and then select `Edit`:
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_09.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_09.png" alt="Trail Map" width="400" height="638"></a>
 </center>
 
@@ -14,14 +14,14 @@ The [Collection Variable](https://learning.postman.com/docs/sending-requests/var
 No additional variables have to be added, but some will be added programmatically.
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_10.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_10.png" alt="Trail Map" width="400" height="437"></a>
 </center>
 
 Select the `Authorization` TAB and ensure that `Bearer Token` has been selected as the type (this too should have been automatically detected from the OpenAPI 3 import)
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_11.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_11.png" alt="Trail Map" width="400" height="437"></a>
 </center>
 
@@ -107,7 +107,7 @@ if (getToken === true) {
 ```
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_12.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_12.png" alt="Trail Map" width="400" height="437"></a>
 </center>
 

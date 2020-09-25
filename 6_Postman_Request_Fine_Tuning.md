@@ -16,7 +16,7 @@ $ curl --request POST \
 A service like [jwt.io](https://jwt.io/) can be used to decode the JWT:
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_22.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_22.png" alt="Trail Map" width="400" height="236"></a>
 </center>
 
@@ -40,7 +40,7 @@ xxxxxxxxxxxxxxxxxxxx,xxxxxxxxxxxxxxxxxxxx,xxxxxxxxxxxxxxxxxxxx@clients
 This request does not require any authorization, but some tests will be added to test the basic functionality of the request.
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_20.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_20.png" alt="Trail Map" width="400" height="113"></a>
 </center>
 
@@ -72,7 +72,7 @@ The first two tests above is as is from the example snippets (4). The third was 
 This request requires an authorization token. The token will be passed by parameter which will be set by the [collection pre-requisite script](4_Postman_Collection_Setup).
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_21.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_21.png" alt="Trail Map" width="400" height="113"></a>
 </center>
 

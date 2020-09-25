@@ -11,7 +11,7 @@ The following steps will demonstrate setting up an API definition, followed by s
 Log on to Auth0 and navigate to `APIs` from where the `Create API` button can be clicked:
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_01.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_01.png" alt="Trail Map" width="400" height="82"></a>
 </center>
 
@@ -24,14 +24,14 @@ Complete the form with the following values:
 | Signing Algorithm | RS256                 |
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_02.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_02.png" alt="Trail Map" width="400" height="360"></a>
 </center>
 
 The API is now defined and for now no additional configuration is required.
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_03.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_03.png" alt="Trail Map" width="400" height="88"></a>
 </center>
 
@@ -40,28 +40,28 @@ The API is now defined and for now no additional configuration is required.
 Navigate to `Applications` from where the `Create Application` button can be clicked:
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_04.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_04.png" alt="Trail Map" width="400" height="83"></a>
 </center>
 
 On the next screen enter the name of the application and select the `machine-to-machine Applications` option
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_05.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_05.png" alt="Trail Map" width="400" height="334"></a>
 </center>
 
 On the next screen select the API created in the previous step
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_06.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_06.png" alt="Trail Map" width="400" height="246"></a>
 </center>
 
 ANd the application is now defined and ready to test
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_07.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/auth0_07.png" alt="Trail Map" width="400" height="296"></a>
 </center>
 

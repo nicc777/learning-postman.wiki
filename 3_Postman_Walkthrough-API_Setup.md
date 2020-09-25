@@ -5,7 +5,7 @@ All examples assume a locally installed version of Postman. The examples here ar
 Before anything can be done, a new workspace needs to be created:
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_01.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_01.png" alt="Trail Map" width="400" height="85"></a>
 </center>
 
@@ -23,7 +23,7 @@ Complete the following details:
 Team functionality is optional - it is not yet covered in this Wiki
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_02.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_02.png" alt="Trail Map" width="400" height="442"></a>
 </center>
 
@@ -32,7 +32,7 @@ Team functionality is optional - it is not yet covered in this Wiki
 Start by defining an API. Ensure the API tab is selected:
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_03.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_03.png" alt="Trail Map" width="400" height="442"></a>
 </center>
 
@@ -48,14 +48,14 @@ Complete the following details:
 The select the file at `$PROJECT_HOME/api-definition/demo-service.yaml`
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_04.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_04.png" alt="Trail Map" width="400" height="442"></a>
 </center>
 
 Clicking on the `Define` TAB should now show your imported YAML file
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_05.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_05.png" alt="Trail Map" width="400" height="153"></a>
 </center>
 
@@ -64,7 +64,7 @@ Clicking on the `Define` TAB should now show your imported YAML file
 To create a new collection from the API is as easy as clicking the `Generate Collection` button
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_06.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_06.png" alt="Trail Map" width="400" height="153"></a>
 </center>
 
@@ -78,13 +78,13 @@ Complete the following details:
 None of the other options need to be selected for the purposes of this lab.
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_07.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_07.png" alt="Trail Map" width="400" height="258"></a>
 </center>
 
 Click `Generate Collection` and the various operations will automatically be created in the new collection, which can be seen once the `Collections` TAB is selected:
 
 <center>
-    <p>click on the map for a image version</p>
+    <p>click on the image for a larger version</p>
     <a href="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_08.png"><img src="https://raw.githubusercontent.com/nicc777/learning-postman/master/images/postman_08.png" alt="Trail Map" width="329" height="480"></a>
 </center>
